@@ -1,0 +1,72 @@
+/* ============================================================
+   THEME — All color values live here.
+   Change anything below to restyle the whole app at once.
+   ============================================================ */
+
+:root {
+  /* ── Accent (brand gradient) ──────────────────────────────
+     --accent       : lighter end of the gradient / hover tints
+     --accent-dark  : darker end of the gradient / active states  */
+  --accent:              #818cf8;
+  --accent-dark:         #6366f1;
+
+  /* Glow / shadow variants derived from the accent palette    */
+  --accent-glow:           rgba(99, 102, 241, 0.45);  /* checkbox, logo shadow    */
+  --accent-glow-btn:       rgba(99, 102, 241, 0.38);  /* add-button shadow        */
+  --accent-glow-save:      rgba(99, 102, 241, 0.35);  /* save-button shadow       */
+  --accent-glow-card:      rgba(99, 102, 241, 0.07);  /* card border tint         */
+  --accent-glow-card-deep: rgba(99, 102, 241, 0.09);  /* light-mode card shadow   */
+
+  /* Focus / interactive state variants                        */
+  --accent-focus:        rgba(129, 140, 248, 0.55);  /* input focused border     */
+  --accent-focus-sm:     rgba(129, 140, 248, 0.45);  /* softer focus border      */
+  --accent-focus-bg:     rgba(129, 140, 248, 0.06);  /* input focused background */
+  --accent-focus-bg-sm:  rgba(129, 140, 248, 0.04);  /* very subtle focus bg     */
+  --accent-badge:        rgba(129, 140, 248, 0.18);  /* active tab badge bg      */
+  --accent-hover:        rgba(129, 140, 248, 0.10);  /* edit button hover bg     */
+
+  /* Used for focus backgrounds in light mode                  */
+  --accent-focus-bg-light: #eef2ff;
+
+  /* ── Page background ─────────────────────────────────────  */
+  --bg-page:   #0c0b1a;
+  --bg-glow-a: rgba(99, 102, 241, 0.18);   /* top-right radial glow   */
+  --bg-glow-b: rgba(139, 92, 246, 0.10);   /* bottom-left radial glow */
+
+  /* ── Card / surface backgrounds ──────────────────────────  */
+  --bg-card:   #141230;   /* main task card background  */
+  --bg-modal:  #0f0e24;   /* dialog / modal background  */
+
+  /* ── Body text ───────────────────────────────────────────  */
+  --text-body: #ede9f8;
+}
+
+/* ── Light-mode overrides ─────────────────────────────────── */
+@media (prefers-color-scheme: light) {
+  :root {
+    --accent:              #6366f1;
+    --accent-dark:         #4f46e5;
+
+    --accent-glow:           rgba(79, 70, 229, 0.45);
+    --accent-glow-btn:       rgba(79, 70, 229, 0.38);
+    --accent-glow-save:      rgba(79, 70, 229, 0.35);
+    --accent-glow-card:      rgba(99, 102, 241, 0.07);
+    --accent-glow-card-deep: rgba(99, 102, 241, 0.09);
+
+    --accent-focus:        rgba(99, 102, 241, 0.55);
+    --accent-focus-sm:     rgba(99, 102, 241, 0.45);
+    --accent-focus-bg:     rgba(99, 102, 241, 0.06);
+    --accent-focus-bg-sm:  rgba(99, 102, 241, 0.04);
+    --accent-badge:        rgba(99, 102, 241, 0.18);
+    --accent-hover:        rgba(99, 102, 241, 0.10);
+
+    --bg-page:   #f5f4ff;
+    --bg-glow-a: rgba(99, 102, 241, 0.14);
+    --bg-glow-b: rgba(139, 92, 246, 0.07);
+
+    --bg-card:   #ffffff;
+    --bg-modal:  #ffffff;
+
+    --text-body: #1e1b4b;
+  }
+}
